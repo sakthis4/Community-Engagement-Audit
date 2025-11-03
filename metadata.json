@@ -1,0 +1,5 @@
+{
+  "name": "Community Engagement Audit",
+  "description": "An application to assess the current state of a school district's community engagement practices and provide a detailed report with scores and recommendations.",
+  "requestFramePermissions": []
+}
